@@ -196,6 +196,19 @@ function serveStatic(req, res) {
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, "http://localhost");
   const route = url.pathname.replace(/\/+$/, "") || "/";
+  if (req.method === "GET" && (route === "/privacy" || route === "/support")) {
+    const file = path.join(ROOT, route.slice(1) + ".html");
+    fs.readFile(file, (err, data) => {
+      if (err) {
+        res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+        res.end("Not found");
+        return;
+      }
+      res.writeHead(200, { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "public, max-age=300" });
+      res.end(data);
+    });
+    return;
+  }
   if (req.method === "GET" && (route === "/deep" || route === "/deep/judge")) {
     send(res, 200, { ok: true, service: "deep-judge" });
     return;
