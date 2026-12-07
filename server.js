@@ -179,18 +179,25 @@ function serveStatic(req, res) {
     res.end("Not found");
     return;
   }
-  fs.readFile(file, (err, data) => {
-    if (err) {
-      res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
-      res.end("Not found");
-      return;
-    }
-    res.writeHead(200, {
-      "Content-Type": TYPES[path.extname(file).toLowerCase()] || "application/octet-stream",
-      "Cache-Control": "public, max-age=300"
+  const sendFile = (target, isFolder) => {
+    fs.readFile(target, (err, data) => {
+      if (err && err.code === "EISDIR" && !isFolder) {
+        sendFile(path.join(target, "index.html"), true);
+        return;
+      }
+      if (err) {
+        res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" });
+        res.end("Not found");
+        return;
+      }
+      res.writeHead(200, {
+        "Content-Type": TYPES[path.extname(target).toLowerCase()] || "application/octet-stream",
+        "Cache-Control": "public, max-age=300"
+      });
+      res.end(data);
     });
-    res.end(data);
-  });
+  };
+  sendFile(file, false);
 }
 
 const server = http.createServer(async (req, res) => {
