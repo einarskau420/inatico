@@ -2,6 +2,12 @@ const http = require("http");
 const fs = require("fs");
 const path = require("path");
 
+// nod. (inatico.com/nod) is loaded on its own, so a problem there can never take down the main site.
+const nodModule = import("./nod-server/index.mjs").catch((err) => {
+  console.error("nod failed to load", err);
+  return null;
+});
+
 const PORT = Number(process.env.PORT || 8787);
 const ROOT = __dirname;
 const BANK_PATH = process.env.DEEP_BANK || path.join(ROOT, "deep-bank.json");
@@ -285,6 +291,13 @@ function serveStatic(req, res) {
 
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url, "http://localhost");
+  if (url.pathname === "/nod" || url.pathname.startsWith("/nod/") || url.pathname.startsWith("/nod-server")) {
+    const nod = await nodModule;
+    if (nod) return nod.default(req, res);
+    res.writeHead(503, { "Content-Type": "text/plain; charset=utf-8" });
+    res.end("nod. is temporarily unavailable");
+    return;
+  }
   const route = url.pathname.replace(/\/+$/, "") || "/";
   if (req.method === "GET" && (route === "/privacy" || route === "/support")) {
     const file = path.join(ROOT, route.slice(1) + ".html");
