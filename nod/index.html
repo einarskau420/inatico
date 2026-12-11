@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>nod. — Get caught up</title>
+    <meta
+      name="description"
+      content="Get caught up. The news, twice a day, as a text. $9 a month after a 30-day free trial. Cancel anytime."
+    />
+    <meta name="theme-color" content="#141414" />
+    <meta property="og:title" content="nod. — Get caught up" />
+    <meta
+      property="og:description"
+      content="Get caught up. The news, twice a day, as a text. $9 a month after a 30-day free trial. Cancel anytime."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/nod/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/nod/css/styles.css?v=live-1" />
+  </head>
+  <body class="home">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="logo" href="/nod/" aria-label="nod. home">nod.</a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#how">How it works</a>
+          <a href="#pricing">Pricing</a>
+          <a class="button button-primary button-nav" href="#trial">Start free trial</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="glow" aria-hidden="true"></div>
+        <div class="wrap hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="signal-dot"></span> The news, twice a day.</p>
+            <h1>Get caught<br />up<span class="hero-period">.</span></h1>
+            <p class="hero-intro">The news you care about. In one text, morning and evening.</p>
+            <p class="hero-detail">No endless articles. No app to open. Just a few moments to know what happened, and get on with your day.</p>
+            <div class="hero-actions"><a class="button button-primary button-hero" href="#trial">Start free trial <span aria-hidden="true">↗</span></a><a class="button button-secondary" href="#today">See a sample</a></div>
+            <p class="hero-terms">30 days free · $9/month after trial · Cancel anytime</p>
+          </div>
+          <figure class="hero-motion hero-scene" aria-label="Animated example of a nod. news briefing arriving on a phone.">
+            <div class="scene-panel">
+              <div class="scene-head"><span>SMS PREVIEW</span><span id="scene-number">01 / 02</span></div>
+              <div class="phone-shell" id="hero-phone" aria-hidden="true">
+                <div class="phone-chrome"><span id="scene-time">7:02</span><span class="phone-island"></span><span class="phone-status"><svg viewBox="0 0 42 13" width="42" height="13" fill="none" aria-hidden="true"><path d="M1 10V8M4 10V6M7 10V4M10 10V2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M15 5a8 8 0 0 1 11 0M17.5 7.5a4.5 4.5 0 0 1 6 0M20.5 10h.1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><rect x="30" y="3" width="10" height="7" rx="2" stroke="currentColor"/><rect x="31.5" y="4.5" width="7" height="4" rx=".8" fill="currentColor"/><path d="M41 5v3" stroke="currentColor" stroke-linecap="round"/></svg></span></div>
+                <div class="hero-scene-copy"><h3 id="scene-greeting">Good morning.</h3><p>A little more informed.</p></div>
+                <article class="hero-chat-card is-visible is-expanded" id="hero-chat-card">
+                  <div class="hero-chat-meta"><span class="hero-chat-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 5.5c-7.15 0-12.5 4.65-12.5 10.3 0 3.25 1.77 6.05 4.65 7.94l-.92 4.02 4.89-2.65c1.22.31 2.51.48 3.88.48 7.15 0 12.5-4.34 12.5-9.79S23.15 5.5 16 5.5Z" fill="#fff"/></svg></span><span class="hero-chat-sender"><span class="hero-chat-brand">nod</span><small class="hero-chat-status" id="scene-status">Text Message</small></span><span class="hero-chat-now">now</span></div>
+                  <div class="hero-chat-expand"><div class="hero-chat-inner"><p id="hero-type-line" class="hero-chat-line">Your morning briefing is here. The stories that matter to you, without the noise.</p></div></div>
+                </article>
+                <div class="phone-home"></div>
+              </div>
+              <div class="scene-rail"><span class="scene-mode is-active" id="scene-morning"><span aria-hidden="true">☼</span> Morning</span><span class="scene-line" aria-hidden="true"><span class="scene-progress"></span></span><span class="scene-mode" id="scene-evening"><span aria-hidden="true">☾</span> Evening</span><button type="button" class="button scene-toggle" id="scene-toggle" aria-label="Pause animation" hidden>Ⅱ</button></div>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" id="today">
+        <div class="wrap">
+          <div class="section-heading"><div><p class="eyebrow">A closer look / 01</p><h2>Today’s text</h2><p class="lede">Make it yours. Pick the topics you follow and switch editions.</p></div><span class="sample-label">Illustrative preview</span></div>
+          <div class="specimen edition-card" id="sample">
+            <div class="edition-controls">
+              <div><p class="control-label">EDITION</p><div class="edition-switch" role="group" aria-label="Sample edition"><button type="button" class="button demo-edition" data-edition="morning" aria-pressed="true"><span aria-hidden="true">☼</span> Morning</button><button type="button" class="button demo-edition" data-edition="evening" aria-pressed="false"><span aria-hidden="true">☾</span> Evening</button></div></div>
+              <div><p class="control-label">YOUR INTERESTS</p><div class="demo-topics" role="group" aria-label="Sample interests"><button type="button" class="button demo-topic" data-topic="sports" aria-pressed="true">Sports</button><button type="button" class="button demo-topic" data-topic="bitcoin" aria-pressed="true">Bitcoin</button><button type="button" class="button demo-topic" data-topic="politics" aria-pressed="true">Swedish politics</button><button type="button" class="button demo-topic" data-topic="tech" aria-pressed="true">Tech</button></div></div>
+            </div>
+            <article class="message edition-message" aria-live="polite" aria-atomic="true">
+              <div class="message-meta"><div class="message-sender"><span class="notification-icon">n.</span><span><span class="sender">nod.</span><small id="edition-label">Morning edition</small></span></div><time class="time" id="edition-time">7:02 AM</time></div>
+              <div class="briefing" id="edition-briefing"><p>Morning. City stayed top after a late winner, and the Swedish derby is on Saturday.</p><p>Bitcoin dipped under the week’s high, then steadied.</p><p>In Stockholm the budget vote holds. The opposition wants a different line on energy.</p><p>Apple pushed the next headset update.</p></div>
+              <div class="message-end"><span>You're caught up.</span><span id="edition-count">4 topics</span></div>
+            </article>
+          </div>
+          <p class="caption">An interactive example, not live news. Your real briefing will be tailored to the interests you choose.</p>
+        </div>
+      </section>
+
+      <section class="section" id="how">
+        <div class="wrap">
+          <h2>How it works</h2>
+          <ol class="steps">
+            <li>
+              <span>01</span>
+              <h3>Morning and evening</h3>
+              <p>A text when the day starts. Another before evening. The same rhythm, every day.</p>
+            </li>
+            <li>
+              <span>02</span>
+              <h3>Short on purpose</h3>
+              <p>A few sentences. What happened, why it matters, and a link if you want the rest.</p>
+            </li>
+            <li>
+              <span>03</span>
+              <h3>Nothing to install</h3>
+              <p>It shows up as an ordinary text. Read it, then put the phone down.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" id="pricing">
+        <div class="wrap">
+          <h2>Pricing</h2>
+          <div class="price-row">
+            <p class="price">$9<small>a month, after 30 days free</small></p>
+            <p class="price-copy">
+              Cancel anytime from the link in any text. Stop before the trial ends and you pay nothing.
+            </p>
+          </div>
+          <ul class="facts">
+            <li>
+              <strong>30 days free</strong>
+              <span>The first month of texts is on us. We message you before it becomes paid.</span>
+            </li>
+            <li>
+              <strong>2 texts a day</strong>
+              <span>Morning and evening. No extra editions, no alerts in between.</span>
+            </li>
+            <li>
+              <strong>Cancel anytime</strong>
+              <span>One link in every text. It ends the same day.</span>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="questions">
+        <div class="wrap">
+          <h2>Questions</h2>
+          <div class="faq">
+            <details>
+              <summary>What actually arrives?</summary>
+              <p>
+                Two texts a day, around 7:00 and 18:00 your time. Each one is a short briefing on your topics, written to be read in a few seconds, with a link to the sources.
+              </p>
+            </details>
+            <details>
+              <summary>What does the trial include?</summary>
+              <p>
+                Everything. For 30 days the texts are free. On day 31 the plan becomes $9 a month. Cancel before then and you are not charged.
+              </p>
+            </details>
+            <details>
+              <summary>How do I cancel?</summary>
+              <p>
+                Every text has a link to your page, where one tap stops the plan the same day. There is no call to make and no account to hunt down.
+              </p>
+            </details>
+            <details>
+              <summary>Which countries?</summary>
+              <p id="country-list">Most of Europe, including Sweden, Norway, Denmark, Finland, the UK, Germany and more. The US and Canada are coming soon.</p>
+            </details>
+            <details>
+              <summary>Where does the news come from?</summary>
+              <p>
+                A briefing written from public reporting, with links back to the sources. It is an original summary, not a copy of someone else’s article.
+              </p>
+            </details>
+            <details>
+              <summary>What happens to my number?</summary>
+              <p>
+                It is used to send the texts and to run the trial. It is not sold. Details are in the <a href="/nod/privacy.html">privacy policy</a>.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section trial" id="trial">
+        <div class="wrap">
+          <div class="trial-layout"><div class="trial-intro"><p class="eyebrow">Your edition / Get started</p><h2>Try it for 30 days.</h2><p class="lede">A few details, and the news becomes yours.</p><div class="trial-plan"><span class="plan-label">THE NOD. MEMBERSHIP</span><p class="plan-price">$0 <small>for your first 30 days</small></p><p>$9 per month after your trial.</p><div class="plan-divider"></div><p>✓ Two briefings a day</p><p>✓ Your interests, your language</p><p>✓ Cancel anytime</p></div></div><div class="trial-card">
+
+          <form class="form" id="trial-form" novalidate>
+            <div class="form-progress"><p class="step-kicker" id="step-kicker">Step 1 of 6 · Mobile number</p><div class="progress-rail" aria-hidden="true"><span class="current"></span><span></span><span></span><span></span><span></span><span></span></div></div><h3 id="step-title">Where should we text you?</h3>
+
+            <fieldset data-step="phone">
+              <div class="field">
+                <label for="country">Country</label>
+                <select id="country" name="country" autocomplete="country"></select>
+              </div>
+              <div class="field" style="margin-top:14px">
+                <label for="phone">Mobile number</label>
+                <input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  inputmode="tel"
+                  autocomplete="tel-national"
+                  placeholder="070 123 45 67"
+                  required
+                  aria-describedby="phone-error"
+                />
+                <p class="error" id="phone-error" role="alert"></p>
+              </div>
+              <label class="check">
+                <input id="consent" name="consent" type="checkbox" aria-describedby="consent-error" />
+                <span>I agree to receive two texts a day from nod. Message and data rates may apply. Cancel anytime from the link in any text.</span>
+              </label>
+              <p class="error" id="consent-error" role="alert"></p>
+            </fieldset>
+
+            <fieldset data-step="verify" hidden>
+              <div class="field">
+                <label for="code">Enter the 6-digit code we just texted to <span id="code-phone"></span></label>
+                <input id="code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="10" aria-describedby="code-error" />
+                <p class="error" id="code-error" role="alert"></p>
+              </div>
+              <button class="linkish" id="resend" type="button">Send a new code</button>
+            </fieldset>
+
+            <fieldset data-step="language" hidden>
+              <div class="field">
+                <label for="language">Choose a language</label>
+                <select id="language" name="language">
+                  <option value="">Choose a language</option>
+                  <option value="en">English</option>
+                  <option value="sv">Swedish</option>
+                  <option value="es">Spanish</option>
+                  <option value="fr">French</option>
+                  <option value="de">German</option>
+                  <option value="no">Norwegian</option>
+                  <option value="da">Danish</option>
+                  <option value="pt">Portuguese</option>
+                </select>
+                <p class="error" id="language-error" role="alert"></p>
+              </div>
+            </fieldset>
+
+            <fieldset data-step="name" hidden>
+              <div class="field">
+                <label for="name">What's your name?</label>
+                <input id="name" name="name" type="text" autocomplete="name" maxlength="40" />
+                <p class="error" id="name-error" role="alert"></p>
+              </div>
+            </fieldset>
+
+            <fieldset data-step="interests" hidden>
+              <div class="field">
+                <label for="interest-search">Choose your interests</label>
+                <input id="interest-search" type="search" placeholder="Search interests" autocomplete="off" />
+                <p class="picked" id="picked" hidden></p>
+                <div class="interest-list" id="interest-list" role="group" aria-label="Interests"></div>
+                <p class="error" id="interest-error" role="alert"></p>
+              </div>
+            </fieldset>
+
+            <fieldset data-step="pay" hidden>
+              <p class="pay-copy">30 days free, then $9 a month. Stripe takes the card securely. Nothing is charged today, and we text you before the trial ends.</p>
+              <p class="error" id="pay-error" role="alert"></p>
+            </fieldset>
+
+            <div class="step-actions">
+              <button class="linkish" id="back" type="button" hidden>Back</button>
+              <button class="button button-primary" id="next" type="button">Continue</button>
+            </div>
+            <p class="fine">
+              2 messages a day. Free for 30 days, then $9 a month until you cancel.
+              <a href="/nod/terms.html">Terms</a> · <a href="/nod/privacy.html">Privacy</a>.
+            </p>
+          </form>
+
+          <div class="done" id="trial-done" hidden>
+            <h3 tabindex="-1">You’re in.</h3>
+            <p class="number" data-phone></p>
+            <p data-note>
+              Your welcome text is on its way. 30 days free, then $9 a month. Cancel anytime from the link in any text.
+            </p>
+            <button class="linkish" id="use-another" type="button">Use a different number</button>
+          </div></div></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <div class="footer-brand">
+          <a class="logo" href="/nod/" aria-label="nod. home">nod.</a>
+          <p class="footer-meta">The news, twice a day.</p>
+        </div>
+        <div class="footer-links">
+          <div>
+            <h2>Product</h2>
+            <ul>
+              <li><a href="#how">How it works</a></li>
+              <li><a href="#pricing">Pricing</a></li>
+              <li><a href="#trial">Free trial</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Legal</h2>
+            <ul>
+              <li><a href="/nod/terms.html">Terms</a></li>
+              <li><a href="/nod/privacy.html">Privacy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="/nod/js/main.js?v=live-1"></script>
+  </body>
+</html>
