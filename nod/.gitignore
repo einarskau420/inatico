@@ -1,0 +1,8 @@
+.env
+.env.*
+node_modules/
+data/subscribers.json
+
+!.env.example
+data/briefing-*.json
+.DS_Store

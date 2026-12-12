@@ -1,3 +1,6 @@
 node_modules
 deep-bank.json
 .env
+nod/data/*.json
+!nod/data/.gitkeep
+.DS_Store
